@@ -1,0 +1,33 @@
+body{
+    background-color: whitesmoke;
+    font-family: Helvetica, sans-serif;
+}
+
+header{
+   text-align: center ;
+   background-color: rgb(224, 16, 16);
+}
+
+nav {
+    
+    list-style: none;
+    
+}
+
+img.centrada {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+table.centrada {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+img {
+    border: 3px solid black;
+    border-radius: 10px;
+}

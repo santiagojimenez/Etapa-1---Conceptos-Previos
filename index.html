@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Conceptos Previos</title>
+        <link rel="stylesheet" href="css/styles.css"/>
+    </head>
+    <body>
+
+    <header> 
+        <h1>Arquitectura Cliente/Servidor</h1>
+        <h5>Conceptos Previos - Santiago Fonseca Jimenez</h5> 
+
+          <nav>
+            <a href="#ClienteServidor">Cliente/Servidor</a>
+            <a href="#DisenoUsuario">Diseño centrado en el Usuario</a>
+            <a href="#InvestigacionEnElTerritorio">Investigación en el Territorio</a>
+          </nav>
+        <hr> 
+
+        <form action="#">
+           <label>Nombre</label>
+           <input type="text"/>
+
+           <label>Fecha de Nacimiento </label>
+           <input type="date"/>
+           <br>
+           <br>
+
+           <input type="submit" value="Enviar"/>
+          
+        </form>
+
+    </header>
+   
+    <main>
+        <article id="ClienteServidor">
+        <h2>Importancia de la Arquitectura Cliente/Servidor</h2>
+        <p>La estructura cliente/servidor es fundamental en la programación web dinámica pues se considera que toda la internet esta construida bajo esta arquitectura.
+           Su funcionamiento es bastante simple, según Luján, S. (2002). “Las aplicaciones funcionan con una arquitectura cliente/servidor: por un lado está el cliente
+           (el navegador, explorador o visualizador) y por otro lado el servidor (el servidor web).”.De esta manera se entiende al cliente como un programa que utiliza 
+           el usuario para comunicarse con el servidor y solicitar la información que este desee, normalmente a través del protocolo HTTP, que facilita la transferencia de información entre distintos equipos.</p>
+
+        <img width="320px" alt="Representación" src="img/servidores.jpg" class="centrada"/>
+
+        <p>De acuerdo con Luján (2002), "el servidor web es un programa que está esperando permanentemente las solicitudes de conexión mediante el protocolo HTTP por parte de los clientes web".
+           Esto indica que el servidor realiza la parte más pesada del trabajo, ya que almacena la información y permanece a la expectativa del cliente. Por ello, suele instalarse en equipos con mayores recursos.
+           Esta relación implica que ambas partes —cliente y servidor— son indispensables y se necesitan mutuamente para tener sentido.</p>
+        
+
+        <table border = 5 style="text-align: center; border-collapse: collapse; width: 200px; font-family: Tw Cen MT Condensed; font-size: 16px; background-color: #f9f9f9;" class="centrada">
+            <tr>
+                <td style="font-size: 19px;">Ventajas</td>
+                <td style="font-size: 19px;">Desventajas</td>
+            </tr>
+
+            <tr>
+                <td>Seguridad más controlada</td>
+                <td>Dependencia del servidor</td>
+            </tr>
+
+            <tr>
+                <td>Fácil mantenimiento</td>
+                <td>Costos de implementación</td>
+            </tr>
+            
+            <tr>
+                <td>Centralización de datos</td>
+                <td>Congestión si hay muchos clientes</td>
+            </tr>
+            
+        </table> 
+
+        <p>Finalmente cabe señalar la gran ventaja en seguridad que brindan los servidores, ya que están protegidos por un firewall que impide el acceso a datos y recursos,
+           no obstante pueden presentar una eventualidad en la que si se presenta una gran concurrencia de clientes el servidor podría “caerse” y los usuarios quedarían sin capacidad operativa.</p> 
+
+        </article>
+        <hr> 
+
+        <article id="DisenoUsuario">
+
+        <h2>Diseño centrado en el Usuario</h2>
+        <p>El diseño basado en el usuario es una metodología que pone al usuario en el centro de todo el proceso de creación de un producto o servicio digital. 
+           La idea principal es entender sus necesidades, expectativas y limitaciones para que el resultado final sea útil, accesible y agradable de usar.
+           No se trata solo de hacer algo “bonito”, sino de que realmente resuelva problemas y aporte valor a quienes lo utilizan.</p>
+
+        <img width="320px" alt="diseño de usuario" src="img/usuario.png" class="centrada">
+
+
+        <h3>Principales características</h3>
+
+       <ol>
+        <li>Se enfoca en las necesidades y experiencias reales de los usuarios </li>
+        <li>Involucra a los usuarios en diferentes fases del diseño (pruebas, retroalimentación, entrevistas, etc.)</li>
+        <li>Busca que los productos sean intuitivos, accesibles y fáciles de aprender.</li>
+        <li>Propone soluciones prácticas que mejoren la experiencia y satisfacción.</li>
+        <li>Es un proceso iterativo: se diseña, se prueba, se ajusta y se mejora constantemente.</li>
+
+       </ol> 
+       </article>
+
+       <hr>
+       <article id="InvestigacionEnElTerritorio">
+
+        <h2>Investigación en el Territorio</h2>
+        <h4>Levantamiento de Requisitos</h4>
+
+        <p>La investigación en el territorio es parte fundamental en el proceso de creación de un programa. Principalmente ayuda a esclarecer los requisitos funcionales y no funcionales que este debe llevar.
+         Con el análisis del entorno se consigue reconocer las personas que usarán la aplicación, sus requerimientos verdaderos y la necesidad real de un avance tecnológico, es decir, 
+         si el proyecto que se esta llevando a cabo realmente generaría un cambio significativo. No es únicamente cuestión de programar, sino de entender para quién y por qué se está creando.</p>
+
+
+        <p>El territorio ayuda a definir requisitos más realistas y útiles. Por ejemplo, se puede notar si las personas usan más dispositivos móviles que computadores o viceversa, o si tienen maneras particulares de hacer su trabajo.
+           Incluso precisar el nivel de conocimiento tecnológico de la población, para crear una interfaz sencilla y fácil de entender. Todo con el fin de descubrir información que puede pasar desapercibida y no está presente en la documentación formal</p>
+
+        <img width="500px" alt="requerimientos" src="img/territorio.png" class="centrada"/>
+
+        <p>En conclusión, la investigación en el territorio mejora notablemente la calidad del producto final y permite tomar decisiones a tiempo en el proceso de desarrollo, reduciendo costos y generando un mayor impacto en la comunidad.</p>
+        </article>
+        <hr>
+
+    <footer>
+        <h2>Referencias</h2>
+        <ul>
+            <li>Blog La arquitectura Cliente-Servidor. (2021). https://reactiveprogramming.io/blog/es/estilos-arquitectonicos/cliente-servidor</li>
+            <li>Luján, S. (2002). Programación de aplicaciones web: historia, principios básicos y clientes web Abrir este documento utilizando ReadSpeaker docReader. (Pág. 39 a 89) https://rua.ua.es/dspace/bitstream/10045/16995/1/sergio_lujan-programacion_de_aplicaciones_web.pdf</li>
+        </ul>
+         <p>&copy; 2025 Conceptos Previos - Todos los derechos reservados</p>
+    </footer>
+    
+
+
+    </main>
+
+    </body>
+</html>
